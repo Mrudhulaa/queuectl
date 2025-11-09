@@ -1,3 +1,5 @@
+## CLI Demo Video
+[Watch the demo here](https://drive.google.com/file/d/1oGkO7nghbGnb1jny7JX2xdQwOka2O-Qr/view?usp=sharing)
 pip3 install click
 python3 -m queuectl enqueue '{"id": "job1", "command": "echo Hello"}'
 python3 -m queuectl list
